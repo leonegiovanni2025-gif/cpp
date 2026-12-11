@@ -1,14 +1,19 @@
+
 #include <iostream>
 using namespace std;
 
 int main() {
   float a,b,c,m;
+   
+    cout<< "inserisci un primo numero"<< endl ;
     cin>>a;
+    cout<< "inserisci un secondo numero"<< endl ;
     cin>>b;
+    cout<< "inserisci un terzo numero"<<endl  ;
     cin>>c;
 
 m=(a+b+c)/3;
 
-    cout<<m;
+    cout<< "la media tra "<< a << " " <<  b << " " <<  c << " " << "è" << " " << m;
     
 }
