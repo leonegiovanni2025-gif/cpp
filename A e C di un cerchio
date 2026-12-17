@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+ float r, A, C;
+    cout<<"inserisci il raggio"<< endl;
+    cin>>r;
+
+    A=(r*r)*3.14;
+    C=r*6.28;
+
+    cout<<"la circonferenza di un cerchio dato raggio di "<<r<<"cm è di "<<C <<"cm" <<endl ;
+    cout<<"l'area del cerchio dato raggio di "<<r<<"cm è di "<< A <<"cm" <<endl ;
+}
