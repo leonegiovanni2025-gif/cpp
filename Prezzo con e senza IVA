@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+ float c,q,p,pIVA;
+    cin>>c;
+    cin>>q;
+    p=c*q;
+    pIVA=p+(p*0.22);
+    cout<<"il totale da pagare senza IVA è di "<<p<<" euro"<<endl;
+    cout<<"il totale da pagare con IVA è di "<<pIVA<<" euro"<<endl;
+    
+}
