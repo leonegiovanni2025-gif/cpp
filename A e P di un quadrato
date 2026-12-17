@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+ int l, A, P;
+    cout<<"inserisci il lato"<< endl;
+    cin>>l;
+
+    A=l*l;
+    P=l*4;
+
+    cout<<"il perimetro del quadrato dato un lato di "<<l<<"cm è di "<< P <<"cm" <<endl ;
+    cout<<"l'area del quadrato dato un lato di "<<l<<"cm è di "<< A <<"cm" <<endl ;
+}
