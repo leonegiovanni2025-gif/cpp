@@ -12,6 +12,6 @@ int main() {
     P=(l1*2)+(l2*2);
 
     cout<<"il perimetro del rettangolo dato un lato di "<<l1<<"cm e uno di "<<l2<<"cm è di "<< P <<"cm" <<endl ;
-    cout<<"l'area del rettangolo dato un lato di "<<l1<<"cm e uno di "<<l2<<"cm è di "<< A <<"cm" <<endl ;
+    cout<<"l'area del rettangolo dato un lato di "<<l1<<"cm e uno di "<<l2<<"cm è di "<< A <<"cm2" <<endl ;
 
 }
